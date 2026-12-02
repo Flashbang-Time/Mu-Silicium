@@ -891,7 +891,7 @@
 | USB Power Delivery   |                            | ❌     |
 | Mass Storage         |                            | ❌     |
 | Windows Boot         | WinPE with guarded AMU fix | ✅     |
-| Linux Boot           |                            | ❌    |
+| Linux Boot           | No indication / hang on boot | ❔    |
 
 <table>
 <tr><th>Windows</th></tr>
