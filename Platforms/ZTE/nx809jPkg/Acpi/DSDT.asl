@@ -81,6 +81,7 @@ DefinitionBlock ("", "DSDT", 2, "ZTE   ", "NX809J  ", 2)
                 Memory32Fixed (ReadWrite, 0x01AC0000, 0x00002000)
                 Memory32Fixed (ReadWrite, 0x0F142000, 0x1000)
                 Memory32Fixed (ReadWrite, 0x0F19E000, 0x1000)
+                Memory32Fixed (ReadWrite, 0x0F130000, 0x4000)
             })
         }
     }
