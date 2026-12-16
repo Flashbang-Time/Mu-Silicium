@@ -930,7 +930,7 @@
 | Mobile Data          |                                 | ❌     |
 | Display              | Only framebuffer                | ⚠️    |
 | Vibration            |                                 | ❌     |
-| Fan                  | Fan turns on by default in UEFI | ❔     |
+| Fan                  | SD Controller power rail is tied to the fan? SdccDxe enables the fan???  | ❔     |
 
 </td></tr>
 </table>
