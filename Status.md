@@ -919,7 +919,7 @@
 | Charging             |                                 | ❌     |
 | WLAN                 |                                 | ❌     |
 | CPU                  |                                 | ✅    |
-| Touchscreen          | Code 10; WIP                    | ❌    |
+| Touchscreen          | WIP!                            | ✅    |
 | Bluetooth            |                                 | ❌     |
 | GPS                  |                                 | ❌     |
 | Speakers             |                                 | ❌     |
