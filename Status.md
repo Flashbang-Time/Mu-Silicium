@@ -890,7 +890,7 @@
 | USB Device Mode      |                            | ❌     |
 | USB Power Delivery   |                            | ❌     |
 | Mass Storage         |                            | ❌     |
-| Windows Boot         | WinPE with guarded AMU fix | ✅     |
+| Windows Boot         | WinPE boots, full Windows BSODs with code 0x0000005C | ✅     |
 | Linux Boot           | No indication / hang on boot | ❔    |
 
 <table>
